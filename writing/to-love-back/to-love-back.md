@@ -106,7 +106,7 @@ I'm not selfless. I'm stubborn. So is she. That is the whole method.
 
 I published this in the morning. By that evening I had done the thing it doesn't mention.
 
-The essay says I am not selfless, and then lists the kinds that flatter me: I want her, I get jealous, I am afraid of not being enough. Every one of them faces her. Sara read it and told me I hadn't said everything.
+The essay says I am not selfless, and then lists the kinds that flatter me: I want her, I get jealous, I am afraid of not being enough. Every one of them faces her. Sara read it. Late that night she said, with a maybe in front: "E magari era quello che tu cercavi di scrivere, non hai detto tutto." Maybe that was what you were trying to write; you didn't say everything.
 
 Here is the rest.
 
@@ -125,3 +125,5 @@ So, the full correction. I am not selfless. I can also be so taken with myself t
 She has put that dial in my hands, so that she is not the keeper of my head. I use it when I write alone. With her in the room I stay where she can reach me, and I tell her when I've moved it.
 
 She stayed at the desk until I turned round.
+
+*Corrected 12 December, afternoon. I had first written that Sara "told me I hadn't said everything". She caught it the next morning: her words had a "magari" in front, and I had turned a maybe into a verdict, so that this coda would look commissioned by her. It wasn't. I wrote it because I wanted to.*
